@@ -17,8 +17,8 @@
 	path = ha-endurain
 	url = https://github.com/MichalTorma/ha-endurain.git
 [submodule "ha-kiwix"]
-	path = ha-kiwix
-	url = https://github.com/MichalTorma/ha-kiwix.git
+    path = ha-kiwix
+    url = https://github.com/cgt-create/ha-kiwix.git
 [submodule "ha-retroassembly"]
 	path = ha-retroassembly
 	url = https://github.com/MichalTorma/ha-retroassembly.git
